@@ -1,0 +1,377 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Trebuchet MS', sans-serif;
+    background: #ffe8f2;
+    color: #713d5b;
+    overflow: hidden;
+}
+
+/* NAVBAR */
+header {
+    height: 75px;
+    background: #f8c8df;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 5%;
+    position: relative;
+    z-index: 10;
+}
+
+header h2 {
+    color: #a74778;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #713d5b;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #e45d9d;
+}
+
+/* SLIDER */
+.slider {
+    display: flex;
+    width: 100%;
+    height: calc(100vh - 125px);
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+}
+
+.slider::-webkit-scrollbar {
+    height: 8px;
+}
+
+.slider::-webkit-scrollbar-thumb {
+    background: #e69abd;
+    border-radius: 20px;
+}
+
+.page {
+    min-width: 100%;
+    height: 100%;
+    scroll-snap-align: start;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+    padding: 40px 8%;
+}
+
+/* HOME */
+.home {
+    background: linear-gradient(120deg, #ffe5f0, #f7bfd9);
+}
+
+.home-content {
+    max-width: 500px;
+}
+
+.small {
+    color: #bf6693;
+    letter-spacing: 3px;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.home h1 {
+    font-size: 75px;
+    color: #b44e80;
+}
+
+.home h2 {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.home-content p {
+    line-height: 1.8;
+}
+
+.home-photo img {
+    width: 320px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 150px 150px 25px 25px;
+    border: 9px solid white;
+    box-shadow: 0 10px 25px #d48bac;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 13px 28px;
+    background: #cf75a1;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+}
+
+/* ABOUT */
+.about {
+    background: #fff1f7;
+}
+
+.photo-box img {
+    width: 300px;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 25px;
+    border: 8px solid white;
+    box-shadow: 0 8px 20px #dba0bd;
+}
+
+.description {
+    max-width: 500px;
+}
+
+.description h1,
+.biodata h1,
+.hobbies h1,
+.contact h1 {
+    font-size: 45px;
+    color: #b44e80;
+    margin-bottom: 25px;
+}
+
+.description p {
+    line-height: 2;
+    margin-bottom: 15px;
+}
+
+/* BIODATA */
+.biodata {
+    background: linear-gradient(120deg, #f9d5e6, #ffeefa);
+}
+
+.biodata-card {
+    width: 650px;
+    background: white;
+    padding: 40px;
+    border-radius: 30px;
+    box-shadow: 0 8px 25px #dca3c1;
+}
+
+.data p {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 15px 0;
+    border-bottom: 1px solid #f1ccdf;
+}
+
+.data span {
+    text-align: right;
+}
+
+/* HOBBIES */
+.hobbies {
+    background: #fff0f7;
+}
+
+.hobby-content {
+    width: 100%;
+    text-align: center;
+}
+
+.hobby-list {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.hobby {
+    background: white;
+    padding: 30px 15px;
+    border-radius: 25px;
+    box-shadow: 0 5px 15px #e2b0c9;
+    transition: 0.3s;
+}
+
+.hobby:hover {
+    transform: translateY(-10px);
+}
+
+.hobby span {
+    font-size: 45px;
+}
+
+.hobby h3 {
+    margin: 15px 0;
+    color: #bd6592;
+}
+
+.hobby p {
+    line-height: 1.6;
+}
+
+/* CONTACT */
+.contact {
+    background: linear-gradient(120deg, #f7c8de, #fff0f7);
+}
+
+.contact-card {
+    background: white;
+    padding: 55px;
+    border-radius: 30px;
+    text-align: center;
+    box-shadow: 0 8px 25px #dca3c1;
+}
+
+.contact-card p {
+    margin: 20px 0;
+    font-size: 17px;
+}
+
+.contact-card h2 {
+    margin-top: 35px;
+    color: #c05d91;
+}
+
+/* BOTTOM */
+.bottom {
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 35px;
+    background: #f8c8df;
+}
+
+.bottom a {
+    color: #9f4774;
+    font-size: 25px;
+    text-decoration: none;
+}
+
+.bottom span {
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+footer {
+    text-align: center;
+    background: #f8c8df;
+    font-size: 12px;
+    padding: 5px;
+}
+
+/* HP */
+@media(max-width: 768px) {
+
+    body {
+        overflow: hidden;
+    }
+
+    header {
+        height: auto;
+        padding: 15px 10px;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        width: 100%;
+        overflow-x: auto;
+        gap: 20px;
+        white-space: nowrap;
+        padding: 5px;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+
+    .slider {
+        height: calc(100dvh - 165px);
+    }
+
+    .page {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+        overflow-y: auto;
+        justify-content: center;
+    }
+
+    .home h1 {
+        font-size: 45px;
+    }
+
+    .home h2 {
+        font-size: 25px;
+    }
+
+    .home-photo img {
+        width: 190px;
+        height: 220px;
+    }
+
+    .photo-box img {
+        width: 180px;
+        height: 210px;
+    }
+
+    .description h1,
+    .biodata h1,
+    .hobbies h1,
+    .contact h1 {
+        font-size: 30px;
+    }
+
+    .description p {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    .biodata-card {
+        width: 100%;
+        padding: 20px;
+    }
+
+    .data p {
+        font-size: 12px;
+    }
+
+    .hobby-list {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .hobby {
+        padding: 15px 8px;
+    }
+
+    .hobby p {
+        font-size: 12px;
+    }
+
+    .contact-card {
+        padding: 25px 15px;
+        width: 100%;
+    }
+
+    .bottom {
+        height: 40px;
+    }
+
+    footer {
+        font-size: 10px;
+    }
+}
